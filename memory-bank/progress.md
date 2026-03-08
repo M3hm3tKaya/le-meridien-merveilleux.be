@@ -15,8 +15,19 @@
 - Cormorant+Jost → Playfair Display+DM Sans+Cormorant Garamond
 - Basit reveal → sinematik animasyonlar (split text, word reveal, clip-path, cursor)
 
+## 8 Mart 2026 Güncellemeleri
+- Hero slider kaldırıldı → tek yuvarlak shiatsu1.jpg hero'da
+- Intro bölümü 3 sütunlu grid'e dönüştürüldü (sol 2 foto | metin | sağ 2 foto)
+- 4 slider fotoğrafı mistik çerçevelerle intro bölümüne yerleştirildi
+- Hero başlık kelime kırılması düzeltildi (.title-line span wrapper)
+- initHeroSlider() JS'den tamamen kaldırıldı
+- Gerçek servis görselleri eklendi (shiatsu-traditionnel, amma, seiki, combi1/2)
+- Madeleine portresi About bölümüne eklendi
+- Custom cursor renk adaptasyonu (açık/koyu section geçişi) eklendi
+- GitHub repo oluşturuldu: M3hm3tKaya/le-meridien-merveilleux.be
+
 ## Bilinen Eksikler
 - EmailJS credentials placeholder
 - Google Maps embed placeholder
-- Placeholder görseller (CSS gradient) — gerçek fotoğraflar gerekli
 - Favicon dosyaları eksik
+- Eski placeholder webp görselleri (images/about/, images/hero/, images/services/*.webp) temizlenebilir

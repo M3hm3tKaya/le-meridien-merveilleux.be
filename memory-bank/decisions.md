@@ -43,3 +43,15 @@
 - Tarih: 7 Mart 2026
 - Karar: Services ve Testimonials açık zemin (#F5F0EB), diğerleri koyu
 - Gerekçe: Nefes alıp veren ritim, monotonluktan kaçınma
+
+## Karar 10: Hero Slider → Tek Yuvarlak Görsel + Intro Mistik Çerçeveler
+- Tarih: 8 Mart 2026
+- Karar: Hero'da slider kaldırıldı, shiatsu1.jpg tek yuvarlak olarak kaldı.
+  Slider'daki 4 fotoğraf intro bölümüne taşındı (metin sağ-sol 2'şer).
+  Mistik tarz copper çerçeve (L-shaped corner ornaments, hafif rotasyon, sepia filter).
+- Gerekçe: Daha dengeli layout, hero sade ve etkileyici, intro'da zengin görsel içerik
+
+## Karar 11: GitHub Repo
+- Tarih: 8 Mart 2026
+- Repo: M3hm3tKaya/le-meridien-merveilleux.be (public)
+- Hosting hedefi: Cloudflare Pages
